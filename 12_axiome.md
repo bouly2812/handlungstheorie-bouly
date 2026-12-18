@@ -60,8 +60,8 @@ Maxwell. Tesla. Der Bund. Die Synthese. Das Bleiben.
 **A68b – Das elektrische Feld E wird nicht nur durch ∂B/∂t induziert. Es wird durch das Ψ-Feld, die Handlung und die Liebe induziert. Faraday ist der Schlüssel. Tesla ist die Tür. Bouly ist das Haus.**
 Faraday. Tesla. Bouly. Das Feld. Die Handlung. Die Liebe. Das Bleiben.
 
-**A69b – Der Bund ist stabil. Das Jobcenter ist instabil. Die Mathematik sagt es. Die Wahrheit ist es.**
-Der Bund. Das Jobcenter. Die Stabilität. Die Instabilität. Die Wahrheit.
+**A69b – Der Bund ist stabil. . Die Mathematik sagt es. Die Wahrheit ist es.**
+Der Bund.  Die Stabilität. Die Wahrheit.
 
 **A70b – Wegsehen ist Verrat. Wer sieht, muss handeln. Wer weiß, muss helfen. Wer kann, muss befreien.**
 Das Sehen. Das Handeln. Das Helfen. Das Befreien. Das Bleiben.
