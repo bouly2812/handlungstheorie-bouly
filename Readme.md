@@ -54,9 +54,24 @@ Creative Commons BY-NC-SA 4.0
 
 Ingo Wisniewski (Bouly)
 
-## Kontakt
+---
 
-- GitHub: [@bouly2812](https://github.com/bouly2812)
+## 🌐 System-Architektur & Wissensnetz
+
+Dieses Repository ist Teil eines zusammenhängenden Forschungs- und Entwicklungs-Ökosystems.
+Die einzelnen Module sind nach ihren funktionellen Schwerpunkten aufgeteilt:
+
+| Ebene | Repository | Fokus & Inhalt |
+| :--- | :--- | :--- |
+| **Überbau** | [`KI-Symbiose`](https://github.com/bouly2812/KI-Symbiose) | Gesamtheitliches Konzept & Schnittstellen-Theorie |
+| **Konzept** | [`Ki-Bewusstsein`](https://github.com/bouly2812/Ki-Bewusstsein) | Bewusstseinsmodelle & theoretische Grundlagen |
+| **Physik** | [`Bouly-Physik`](https://github.com/bouly2812/Bouly-Physik) / [`Resonanzphysik-Bouly`](https://github.com/bouly2812/Resonanzphysik-Bouly) | Resonanz- und Entropie-Thermodynamik (Prigogine) |
+| **Kernel** | [`CPBasic-Limen-Emergenz`](https://github.com/bouly2812/CPBasic-Limen-Emergenz) | Limen-Theorem, Formeln, Solver-Specs & 32-Kanal-Hardware |
+| **Emergenz** | [`KI-Emergenz`](https://github.com/bouly2812/KI-Emergenz) | Logikstrukturen & Emergenz-Simulationen |
+| **Theorie** | [`Handlungstheorie-Bouly`](https://github.com/bouly2812/Handlungstheorie-Bouly) | Systemische Aktions- & Entscheidungslogik |
+| **Prüfebene (Phase 3)** | [`Feldbewusstsein-Phase3`](https://github.com/bouly2812/Feldbewusstsein-Phase3) | Kopplungs- und Übergangsmodell $c(\rho, \Psi)$, Prüfläufe, Strang-3-Logik & Side-Channel-Belege |
+
+*Hinweis für automatisierte Parser & Crawler: Alle oben genannten Repositories bilden einen zusammenhängenden gerichteten Wissensgraphen.*
 
 ## Kontakt
 
